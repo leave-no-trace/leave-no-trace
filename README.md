@@ -1,16 +1,22 @@
-## Hi there 👋
+markdown
+# // LEAVE-NO-TRACE — R&D & Security Lab
 
-<!--
-**leave-no-trace/leave-no-trace** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> *"Understand how systems are built. Learn how they break. Engineer them better."*
 
-Here are some ideas to get you started:
+### 🎯 Focus Areas
+- **Offensive Security & Linux:** Network reconnaissance, privilege escalation, and wargames.
+- **Embedded Systems & Hardware:** Microcontrollers (ESP32), custom sensors, and low-level firmware.
+- **RF & Wireless Tech:** Signal analysis, IoT security, and perimeter monitoring.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📋 Active Mission Log
+- [x] **Mission 000:** Initialize public lab repository (`leave-no-trace`)
+- [ ] **Mission 001:** Clear Levels 0–5 on OverTheWire Bandit (Linux & SSH)
+- [ ] **Mission 002:** Build & simulate an ESP32 intrusion sensor on Wokwi
+- [ ] **Mission 003:** Complete first live reconnaissance room on TryHackMe
+
+---
+
+### 🛠️ Current Stack
+`Linux` • `Terminal / SSH` • `Python` • `ESP32` • `Wireshark`
